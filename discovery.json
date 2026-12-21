@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:49:29.625Z",
+  "generated_at": "2026-12-21T03:24:41.886Z",
   "queries": [
     "羽田空港 ライブ",
     "haneda airport live",
@@ -9,16 +9,6 @@
   "known_channels": 9,
   "candidates": [
     {
-      "videoId": "BUPtUFCKGuA",
-      "title": "Heathrow Airport Live - Monday 14th December 2026",
-      "channelId": "UC6q_hfBThkGdmQ5Vb4kWjWA",
-      "channelTitle": "Flight Focus 365",
-      "foundBy": "haneda airport live",
-      "live": true,
-      "embeddable": true,
-      "viewers": "1579"
-    },
-    {
       "videoId": "jL6x2Bfqdak",
       "title": "LIVE cameras around Japan! Let&#39;s armchair travel! | smooth jazz music",
       "channelId": "UCO3TJbHlgOoC-u9-0tcllOQ",
@@ -26,17 +16,7 @@
       "foundBy": "羽田空港 ライブ",
       "live": true,
       "embeddable": false,
-      "viewers": "289"
-    },
-    {
-      "videoId": "k2qUT1WWOaA",
-      "title": "🔴LIVE at NARITA International Airport Plane Spotting　2026.12.14 成田空港ライブカメラ 成田空港　NRT/RJAA",
-      "channelId": "UCH1R8j9ReS3GSV3wi58Xu1A",
-      "channelTitle": "Love Flight Jack",
-      "foundBy": "羽田空港 ライブ",
-      "live": true,
-      "embeddable": true,
-      "viewers": "265"
+      "viewers": "557"
     },
     {
       "videoId": "n4I0d44oBEs",
@@ -46,17 +26,37 @@
       "foundBy": "haneda airport live",
       "live": true,
       "embeddable": true,
-      "viewers": "218"
+      "viewers": "442"
     },
     {
-      "videoId": "5sJbHWurzg0",
-      "title": "【LIVE】大阪・伊丹空港ライブカメラ　飛行機の離着陸や空港の様子は？ OSAKA  Itami Airport【生配信】",
-      "channelId": "UCkKJhKO73xF1pK5h9R82ZGQ",
-      "channelTitle": "MBS NEWS",
+      "videoId": "qPeO_5SLG88",
+      "title": "🇯🇵✈️羽田空港 ライブカメラ Haneda Airport Live December 21, 2026 生中継 2026年12月21日 羽田空港ライブ",
+      "channelId": "UCdBWycb82SExdsG0nSFqQ2w",
+      "channelTitle": "AeroEye Japan",
       "foundBy": "羽田空港 ライブ",
       "live": true,
       "embeddable": true,
-      "viewers": "165"
+      "viewers": "420"
+    },
+    {
+      "videoId": "KzsNnyN8D_Q",
+      "title": "🔴LIVE 24/7 LAX Airport Action Runways 25L &amp; 25R | LIVE Plane Spotting with ATC!",
+      "channelId": "UCox5yCEEjk4iYbhLgyj90EQ",
+      "channelTitle": "AirlineVideosLive+",
+      "foundBy": "haneda airport live",
+      "live": true,
+      "embeddable": true,
+      "viewers": "227"
+    },
+    {
+      "videoId": "jLm26eRhrWg",
+      "title": "🔴 Japan Now (24/7 Live Cameras)",
+      "channelId": "UChnIgJ8_PDy0AwV84XP9HTA",
+      "channelTitle": "Earth Now",
+      "foundBy": "haneda airport live",
+      "live": true,
+      "embeddable": true,
+      "viewers": "227"
     },
     {
       "videoId": "V7_orOtu-oo",
@@ -66,37 +66,17 @@
       "foundBy": "haneda airport live",
       "live": true,
       "embeddable": true,
-      "viewers": "136"
+      "viewers": "156"
     },
     {
-      "videoId": "ckAZA7vqMrE",
-      "title": "【LIVE 中部国際空港 】ANAちいかわジェット、ポケモンジェットが来るか！？",
-      "channelId": "UCNKp7RCjxWKpj_Lca_E6bTw",
-      "channelTitle": "Nastamen【なすためん】",
+      "videoId": "5sJbHWurzg0",
+      "title": "【LIVE】大阪・伊丹空港ライブカメラ　飛行機の離着陸や空港の様子は？ OSAKA  Itami Airport【生配信】",
+      "channelId": "UCkKJhKO73xF1pK5h9R82ZGQ",
+      "channelTitle": "MBS NEWS",
       "foundBy": "羽田空港 ライブ",
       "live": true,
       "embeddable": true,
-      "viewers": "87"
-    },
-    {
-      "videoId": "qZSIqs5I1ic",
-      "title": "[羽田空港 ライブカメラ] - 今飛んでいる飛行機が見える！リアルタイム航空無線＆3Dレーダー管制｜Haneda Live ATC 24/7 (RJTT)",
-      "channelId": "UCHB8-XbfawI0QsLTryrRnUA",
-      "channelTitle": "Live 3D Airport ATC + WX",
-      "foundBy": "羽田空港 ライブ",
-      "live": true,
-      "embeddable": true,
-      "viewers": "54"
-    },
-    {
-      "videoId": "SgvpyjQX_HM",
-      "title": "LHR Airport LIVE 24/7 • Heathrow, London",
-      "channelId": "UCcGI_kXwKl_QhyW9jK_8gIA",
-      "channelTitle": "Flightradar24",
-      "foundBy": "haneda airport live",
-      "live": true,
-      "embeddable": true,
-      "viewers": "47"
+      "viewers": "106"
     },
     {
       "videoId": "Yzl9offu5g8",
@@ -106,7 +86,37 @@
       "foundBy": "羽田空港 ライブ",
       "live": true,
       "embeddable": true,
-      "viewers": "40"
+      "viewers": "72"
+    },
+    {
+      "videoId": "Azbdr5jbN6o",
+      "title": "【LIVE】いまの新千歳空港／Live streaming from Hokkaido　 New Chitose Airport　北海道ｏｎ天気カメラ",
+      "channelId": "UCuY1i-Tic2G2xmox2_0h-Fw",
+      "channelTitle": "HTB北海道テレビ",
+      "foundBy": "haneda live",
+      "live": true,
+      "embeddable": true,
+      "viewers": "68"
+    },
+    {
+      "videoId": "qZSIqs5I1ic",
+      "title": "[羽田空港 ライブカメラ] - 今飛んでいる飛行機が見える！リアルタイム航空無線＆3Dレーダー管制｜Haneda Live ATC 24/7 (RJTT)",
+      "channelId": "UCHB8-XbfawI0QsLTryrRnUA",
+      "channelTitle": "Live 3D Airport ATC + WX",
+      "foundBy": "羽田空港 ライブ",
+      "live": true,
+      "embeddable": true,
+      "viewers": "56"
+    },
+    {
+      "videoId": "iIUCaiiMmNs",
+      "title": "OFFICIAL LAS Vegas Airport LIVE Camera: Departures, Arrivals, and the Strip - All in One!",
+      "channelId": "UCYDCnc3YBEqxfuhvQ4rxqSA",
+      "channelTitle": "LAS Vegas Airport LIVE",
+      "foundBy": "haneda airport live",
+      "live": true,
+      "embeddable": true,
+      "viewers": "46"
     },
     {
       "videoId": "1dY5_2BScEE",
@@ -116,17 +126,7 @@
       "foundBy": "羽田空港 ライブ",
       "live": true,
       "embeddable": true,
-      "viewers": "34"
-    },
-    {
-      "videoId": "NokinTfqIaM",
-      "title": "【ライブカメラ】山口宇部空港ライブカメラ(Yamaguchi Ube Airport Live) テレビ西日本　Live配信",
-      "channelId": "UCZ0U1AoJOKVdlejhjUU1fBg",
-      "channelTitle": "福岡TNC ニュース",
-      "foundBy": "羽田空港 ライブ",
-      "live": true,
-      "embeddable": true,
-      "viewers": "29"
+      "viewers": "33"
     },
     {
       "videoId": "W0V8-6WrgBY",
@@ -136,7 +136,17 @@
       "foundBy": "haneda live",
       "live": true,
       "embeddable": true,
-      "viewers": "28"
+      "viewers": "25"
+    },
+    {
+      "videoId": "NokinTfqIaM",
+      "title": "【ライブカメラ】山口宇部空港ライブカメラ(Yamaguchi Ube Airport Live) テレビ西日本　Live配信",
+      "channelId": "UCZ0U1AoJOKVdlejhjUU1fBg",
+      "channelTitle": "福岡TNC ニュース",
+      "foundBy": "羽田空港 ライブ",
+      "live": true,
+      "embeddable": true,
+      "viewers": "24"
     },
     {
       "videoId": "WvVVRn_rotk",
@@ -146,17 +156,17 @@
       "foundBy": "羽田空港 ライブ",
       "live": true,
       "embeddable": true,
-      "viewers": "16"
+      "viewers": "15"
     },
     {
-      "videoId": "eS9qhrWtKTw",
-      "title": "【LIVE】伊丹空港 (ITM)ライブカメラ　日本航空　伊丹空港で羽田行きの便などで搭乗見合わせ　システム不具合が全国の空港で発生か｜ Itami Airport - Osaka＜カンテレ＞",
-      "channelId": "UCQhaZjODkIjuv38d-i5TVRw",
-      "channelTitle": "カンテレNEWS",
-      "foundBy": "haneda live",
+      "videoId": "fC0SvFclg3U",
+      "title": "【ライブ配信】中部国際空港（セントレア）・国際線（CHUBU CENTRAIR International Airport）#空港 #LIVEカメラ #中京テレビLIVE",
+      "channelId": "UCxiRdfyH0FtFCRZTRfRsdsA",
+      "channelTitle": "中京テレビNEWS",
+      "foundBy": "羽田空港 ライブ",
       "live": true,
       "embeddable": true,
-      "viewers": "11"
+      "viewers": "13"
     },
     {
       "videoId": "KWarKq_pvTM",
@@ -166,7 +176,7 @@
       "foundBy": "羽田空港 ライブ",
       "live": true,
       "embeddable": true,
-      "viewers": "9"
+      "viewers": "8"
     },
     {
       "videoId": "2ZDVsBl0hKE",
@@ -176,14 +186,14 @@
       "foundBy": "羽田空港 ライブ",
       "live": true,
       "embeddable": true,
-      "viewers": "7"
+      "viewers": "3"
     },
     {
-      "videoId": "vCywdIVE-o0",
-      "title": "【羽田空港・東京夜景】📺上空から 飛行機の着陸・離陸を表示⏱ リアルタイム配信中",
-      "channelId": "UClBBTDumgJDB5K8l6dPojWw",
-      "channelTitle": "8K VIDEO",
-      "foundBy": "羽田空港 ライブ",
+      "videoId": "E9BLj7Ql1Pk",
+      "title": "羽田空港 出発案内ボード【パタパタ】24時間ライブ",
+      "channelId": "UCmDz-nuDFixrSWbWjCqeQDw",
+      "channelTitle": "羽田空港 出発案内ボード【パタパタ】24時間ライブ",
+      "foundBy": "haneda live",
       "live": true,
       "embeddable": true,
       "viewers": "1"
@@ -199,10 +209,20 @@
       "viewers": null
     },
     {
-      "videoId": "pb0por8Anx4",
+      "videoId": "RtvCwaNyDQ0",
       "title": "🔴 羽田空港ライブ 3Dフライトトラッカー｜Tokyo Haneda Airport LIVE (HND)",
       "channelId": "UCvwqxZhtbVloQPRVppozN2A",
       "channelTitle": "Plane Spotting JFK LAX O'Hare Haneda",
+      "foundBy": "羽田空港 ライブ",
+      "live": true,
+      "embeddable": true,
+      "viewers": null
+    },
+    {
+      "videoId": "792tymEp0Vk",
+      "title": "【羽田空港・東京夜景】📺上空から 飛行機の着陸・離陸を表示⏱ リアルタイム配信中",
+      "channelId": "UClBBTDumgJDB5K8l6dPojWw",
+      "channelTitle": "8K VIDEO",
       "foundBy": "羽田空港 ライブ",
       "live": true,
       "embeddable": true,
@@ -219,7 +239,7 @@
       "viewers": null
     },
     {
-      "videoId": "k_e9-7Uern0",
+      "videoId": "hTgmK_q1fV0",
       "title": "🔴【Aircraft Tracking】Tokyo Haneda Airport 24/7 Live Aircraft Tracking | HND / RJTT",
       "channelId": "UC936LZdyMB43ZSFW1hn4TBA",
       "channelTitle": "Terragrows",
